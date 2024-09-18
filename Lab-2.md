@@ -30,8 +30,6 @@ Forward Lookup Zones are used to resolve hostnames to IP addresses. In contrast,
 
 The Directory Services Restore Mode (DSRM) password is used for recovery purposes. It’s critical for maintaining directory integrity in case of system failures.
 
-**## Tasks Completed**
-
 ## Initial Configuration:
 
 Set the server's IP address to 10.0.5.5, configured the subnet mask, gateway, and DNS settings.
