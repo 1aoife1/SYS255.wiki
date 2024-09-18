@@ -1,10 +1,10 @@
 Tech Journal Entry: Lab02 - AD DS and DNS
 Date: 9/18/2024
 
-**## Overview**
+## Overview
 In this lab, I configured Active Directory Domain Services (AD DS) and Domain Name System (DNS) on a Windows Server 2019 virtual machine. This setup serves as a foundational element for managing network resources in a Windows environment.
 
-**## Objectives**
+## Objectives
 Install and configure AD DS.
 Set up DNS to support the Active Directory environment.
 Join a workstation to the newly created domain.
