@@ -1,0 +1,1 @@
+I had to find a new app on AD01, Group Policy Manager, and peruse through the settings until I managed to find out how to create a group policy. I then clicked edit, went to Preferences, Windows Settings, Drive Maps, and clicked on Map New Drive. I chose s as the letter, and the Share location as the location.
