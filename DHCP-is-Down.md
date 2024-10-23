@@ -7,21 +7,23 @@
 Accessed PowerShell with administrative privileges.
 Executed the command in remote powershell to authorize the DHCP server:
 
-Add-DhcpServerInDC -DnsName "FS01-Henzly" -IpAddress "10.0.5.8"
+* Add-DhcpServerInDC -DnsName "FS01-Henzly" -IpAddress "10.0.5.8"
 
 Verified the server was successfully authorized in ADDS.
 Refreshed the DHCP Server
 
 Restarted the DHCP service to ensure all configurations were applied.
-Remote Access to ADDS
+
+# Remote Access to ADDS
 
 Established a remote PowerShell session to the ADDS environment:
 
-Enter-PSSession -ComputerName "ADDS-Server" -Credential (Get-Credential)
+* Enter-PSSession -ComputerName "ADDS-Server" -Credential (Get-Credential)
+
 Retrieved DHCP Leases
 
-Executed the Get-DhcpServerv4Lease cmdlet to fetch active leases:
+## Executed the Get-DhcpServerv4Lease cmdlet to fetch active leases:
 
-Get-DhcpServerv4Lease -ScopeId "10.0.5.10"
+* Get-DhcpServerv4Lease -ScopeId "10.0.5.10"
 
 Analyzed the output to monitor IP address distribution and lease expiration.
