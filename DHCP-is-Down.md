@@ -16,13 +16,12 @@ Restarted the DHCP service to ensure all configurations were applied.
 Remote Access to ADDS
 
 Established a remote PowerShell session to the ADDS environment:
-powershell
-Copy code
+
 Enter-PSSession -ComputerName "ADDS-Server" -Credential (Get-Credential)
 Retrieved DHCP Leases
 
 Executed the Get-DhcpServerv4Lease cmdlet to fetch active leases:
-powershell
-Copy code
-Get-DhcpServerv4Lease -ScopeId "192.168.1.0"
+
+Get-DhcpServerv4Lease -ScopeId "10.0.5.10"
+
 Analyzed the output to monitor IP address distribution and lease expiration.
