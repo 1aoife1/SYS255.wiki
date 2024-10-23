@@ -1,15 +1,14 @@
-Implementation Steps
-Installed DHCP Services on FS01-Henzly
+# Implementation Steps
 
-Utilized Active Directory Domain Services (ADDS) for installation.
-Confirmed installation completion and service status.
-Authorized the DHCP Server
+* Utilized Active Directory Domain Services (ADDS) for installation.
+* Confirmed installation completion and service status.
+* Authorized the DHCP Server
 
 Accessed PowerShell with administrative privileges.
-Executed the command to authorize the DHCP server:
-powershell
-Copy code
-Add-DhcpServerInDC -DnsName "FS01-Henzly" -IpAddress "192.168.1.10"
+Executed the command in remote powershell to authorize the DHCP server:
+
+Add-DhcpServerInDC -DnsName "FS01-Henzly" -IpAddress "10.0.5.8"
+
 Verified the server was successfully authorized in ADDS.
 Refreshed the DHCP Server
 
